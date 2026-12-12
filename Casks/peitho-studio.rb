@@ -1,6 +1,6 @@
 cask "peitho-studio" do
-  version "0.1.13"
-  sha256 "0e7249e3c11d373bead21af59916a25e25e370fac0076264dda4fde7036528f5"
+  version "0.1.14"
+  sha256 "6d1336ac3fbd49a3a3ea6bfb25a3a1a946d17dd4d09a29680b5efcc811fcef1d"
 
   url "https://github.com/piconic-ai/peitho-studio/releases/download/v#{version}/Peitho-Studio_#{version}_aarch64.dmg"
   name "Peitho Studio"
